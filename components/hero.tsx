@@ -9,7 +9,7 @@ export function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative flex items-center justify-center overflow-hidden pt-4 pb-4 sm:pt-6 sm:pb-6 px-4 min-h-[65vh] sm:min-h-[75vh]"
+      className="relative flex items-center justify-center overflow-hidden pt-8 pb-10 sm:pt-10 sm:pb-14 px-4"
     >
       {/* Subtle background shapes with gentle floating animation */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -59,7 +59,7 @@ export function Hero() {
           }`}
         >
           <a
-            href="https://trksy.org/aff_c?offer_id=4332&aff_id=26188"
+            href="https://trksy.org/aff_c?offer_id=4321&aff_id=26188"
             target="_blank"
             rel="noopener noreferrer"
             className="touch-button group inline-flex items-center gap-3 bg-[#0046be] text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-[#003a9e] transition-all duration-300 hover:shadow-xl hover:shadow-[#0046be]/20 hover:-translate-y-0.5"

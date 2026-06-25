@@ -26,7 +26,7 @@ const steps = [
   },
   {
     icon: Trophy,
-    title: "Receive your $750 Best Buy gift card",
+    title: "Receive your $1500 Best Buy gift card",
     description: "Delivered straight to your inbox",
   },
 ];

@@ -11,7 +11,7 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: "Best Buy Method",
-  description: "Discover how people are unlocking up to $750 in Best Buy rewards. Complete simple steps and claim your gift card today.",
+  description: "Discover how people are unlocking up to $1500 in Best Buy rewards. Complete simple steps and claim your gift card today.",
   generator: "v0.app",
   icons: {
     icon: [
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     title: "Best Buy Method",
-    description: "Unlock up to $750 in Best Buy rewards with a simple process.",
+    description: "Unlock up to $1500 in Best Buy rewards with a simple process.",
     siteName: "Best Buy Method",
     images: [
       {
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Best Buy Method",
-    description: "Unlock up to $750 in Best Buy rewards with a simple process.",
+    description: "Unlock up to $1500 in Best Buy rewards with a simple process.",
     images: ["/og-image.jpg"],
   },
   other: {
