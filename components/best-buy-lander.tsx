@@ -1,9 +1,8 @@
 "use client"
 
 import { useState } from "react"
-import Image from "next/image"
 
-const AFFILIATE_LINK = "https://trksy.org/aff_c?offer_id=4332&aff_id=26188"
+const AFFILIATE_LINK = "https://linkthem.net/?offer_id=4332&aff_id=26188"
 
 const BLUE = "#0046BE"
 const BLUE_DEEP = "#001E52"
@@ -73,9 +72,9 @@ const FAQS = [
 ]
 
 const AVATARS = [
-  { src: "/avatars/bb-shopper-1.png", alt: "Smiling young man in a navy zip hoodie" },
-  { src: "/avatars/bb-shopper-2.png", alt: "Smiling woman with glasses in a charcoal sweater" },
-  { src: "/avatars/bb-shopper-3.png", alt: "Smiling man with short dark hair in a light blue shirt" },
+  { src: "/avatars/bb-shopper-1.webp", alt: "Smiling young man in a navy zip hoodie" },
+  { src: "/avatars/bb-shopper-2.webp", alt: "Smiling woman with glasses in a charcoal sweater" },
+  { src: "/avatars/bb-shopper-3.webp", alt: "Smiling man with short dark hair in a light blue shirt" },
 ]
 
 function Icon({ d, className = "w-6 h-6", color = BLUE }: { d: string; className?: string; color?: string }) {
@@ -277,14 +276,20 @@ export default function BestBuyRewardLander() {
               <div className="flex items-center gap-3">
                 <div className="flex -space-x-2">
                   {AVATARS.map((a) => (
-                    <Image
+                    <span
                       key={a.src}
-                      src={a.src || "/placeholder.svg"}
-                      alt={a.alt}
-                      width={72}
-                      height={72}
-                      className="w-9 h-9 rounded-full border-2 border-white/60 object-cover"
-                    />
+                      className="block w-9 h-9 shrink-0 rounded-full border-2 border-white/60 overflow-hidden"
+                      style={{ backgroundColor: BLUE_BRIGHT }}
+                    >
+                      <img
+                        src={a.src}
+                        alt={a.alt}
+                        width={36}
+                        height={36}
+                        decoding="async"
+                        className="w-full h-full object-cover text-transparent"
+                      />
+                    </span>
                   ))}
                 </div>
                 <span className="text-white/80 text-sm leading-tight max-w-[200px] text-left">
