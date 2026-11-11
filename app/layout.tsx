@@ -13,7 +13,7 @@ const SITE_URL = "https://www.bestbuydiscounts.com"
 const SITE_NAME = "Best Buy Discounts"
 const TITLE = "The Best Buy Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on TVs, laptops, gaming gear, and home appliances. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden discount codes on Black Friday TVs, laptops, gaming gear, and Christmas gifts this holiday season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,11 +25,13 @@ export const metadata: Metadata = {
     "Best Buy promo code",
     "Best Buy discounts",
     "Best Buy electronics deals",
-    "Best Buy rewards program",
-    "TV and home theater deals",
-    "laptop and tablet deals",
-    "gaming console and VR deals",
-    "appliance and smart home deals",
+    "Best Buy Black Friday deals",
+    "Best Buy holiday deals",
+    "Best Buy Christmas gifts",
+    "Black Friday TV deals",
+    "Black Friday laptop deals",
+    "gaming console holiday deals",
+    "Christmas tech gifts and stocking stuffers",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -49,6 +51,14 @@ export const metadata: Metadata = {
     },
   },
   generator: "v0.app",
+  icons: {
+    icon: [
+      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
+      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-icon.png",
+  },
   openGraph: {
     type: "website",
     url: SITE_URL,
@@ -61,7 +71,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1024,
         height: 1024,
-        alt: "A flat-screen 4K television with a soundbar, a laptop beside a tablet, a video game controller with a VR headset, and a refrigerator next to a smart speaker, drawn as white line-art icons on a deep royal blue background",
+        alt: "Holiday tech flat-lay: a 4K TV, laptop, game controller, and headphones beside red-wrapped Christmas gifts, pine sprigs, and snowflakes on a deep royal blue background",
       },
     ],
   },
@@ -92,7 +102,7 @@ export default function RootLayout({
     <html lang="en" className="bg-white">
       <body className={`${inter.variable} font-sans antialiased`}>
         {children}
-        <Analytics />
+        {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
   )

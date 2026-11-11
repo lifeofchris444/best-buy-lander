@@ -8,6 +8,13 @@ const BLUE = "#0046BE"
 const BLUE_DEEP = "#001E52"
 const BLUE_BRIGHT = "#1D6FE8"
 const INK = "#111213"
+const HOLIDAY_RED = "#C8102E"
+
+const GIFT_ICON =
+  "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z"
+const SNOWFLAKE_ICON =
+  "M12 2v20 M4.9 6.5l14.2 11 M19.1 6.5L4.9 17.5 M9.5 3.5L12 6l2.5-2.5 M9.5 20.5L12 18l2.5 2.5"
+const TAG_ICON = "M3 12V4h8l10 10-8 8L3 12z M7.5 7.5h.01"
 
 const STEPS = [
   {
@@ -28,31 +35,31 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered straight to your inbox.",
+    d: "Delivered straight to your inbox, just in time for Black Friday.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "TVs & Home Theater",
-    d: "4K and OLED screens, soundbars, and streaming devices.",
+    t: "Black Friday TVs & Home Theater",
+    d: "Big-screen 4K and OLED TVs, soundbars, and streaming devices.",
     icon: "M3 4h18v12H3z M9 20h6 M12 16v4 M6 19h1 M9 19h6",
   },
   {
-    t: "Computers & Tablets",
-    d: "Laptops, desktops, tablets, and monitors.",
+    t: "Black Friday Laptops & Tablets",
+    d: "Laptops, tablets, and monitors for work, school, or gifting.",
     icon: "M3 5h13v9H3z M1 17h17 M19 6h4v12h-4z M20.5 16h1",
   },
   {
-    t: "Gaming & VR",
-    d: "Consoles, controllers, headsets, and new releases.",
+    t: "Gaming Gifts & Consoles",
+    d: "Consoles, controllers, VR headsets, and the season's biggest releases.",
     icon: "M7 9h10a5 5 0 015 5 3 3 0 01-5.4 1.8L15 14H9l-1.6 1.8A3 3 0 012 14a5 5 0 015-5z M8 11v3 M6.5 12.5h3 M16 12h.01 M17.5 14h.01",
   },
   {
-    t: "Appliances & Smart Home",
-    d: "Kitchen appliances, speakers, and smart devices.",
-    icon: "M4 3h9v18H4z M4 10h9 M7 6v2 M7 13v3 M17.5 19h.01 M15.5 16.5a3 3 0 014 0 M13.5 14a5.5 5.5 0 017 0",
+    t: "Christmas Gifts & Stocking Stuffers",
+    d: "Headphones, smart speakers, cameras, and tech gifts for everyone on your list.",
+    icon: GIFT_ICON,
   },
 ]
 
@@ -211,7 +218,7 @@ export default function BestBuyRewardLander() {
         @keyframes cardShine { 0%, 55% { background-position: 135% 0; } 85%, 100% { background-position: -60% 0; } }
         .icon-bob { animation: iconBob 4.5s ease-in-out infinite; }
         @keyframes iconBob { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-5px) rotate(-5deg); } }
-        .cat-spark { position: absolute; top: 16px; right: 18px; color: #0046BE; animation: sparkTwinkle 3.4s ease-in-out infinite; }
+        .cat-spark { position: absolute; top: 16px; right: 18px; color: #C8102E; animation: sparkTwinkle 3.4s ease-in-out infinite; }
         @keyframes sparkTwinkle { 0%, 100% { transform: scale(.75) rotate(0deg); opacity: .15; } 50% { transform: scale(1.2) rotate(25deg); opacity: .45; } }
 
         .faq-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s cubic-bezier(.16,1,.3,1); }
@@ -243,19 +250,18 @@ export default function BestBuyRewardLander() {
         style={{ background: `linear-gradient(170deg, ${BLUE_BRIGHT} 0%, ${BLUE} 45%, ${BLUE_DEEP} 100%)` }}
       >
         <div className="orb w-96 h-96 -top-24 -left-24" style={{ backgroundColor: "#4C8DF0" }} />
-        <div className="orb w-80 h-80 top-1/3 -right-20" style={{ backgroundColor: "#001E52", animationDelay: "-6s" }} />
+        <div
+          className="orb w-80 h-80 top-1/3 -right-20"
+          style={{ backgroundColor: HOLIDAY_RED, opacity: 0.35, animationDelay: "-6s" }}
+        />
         <div className="drifter left-[8%] top-[30%]">
-          <Icon d="M3 4h18v12H3z M9 20h6 M12 16v4" color="#fff" className="w-8 h-8" />
+          <Icon d={SNOWFLAKE_ICON} color="#fff" className="w-8 h-8" />
         </div>
         <div className="drifter right-[10%] top-[18%]" style={{ animationDelay: "-3s" }}>
-          <Icon
-            d="M7 9h10a5 5 0 015 5 3 3 0 01-5.4 1.8L15 14H9l-1.6 1.8A3 3 0 012 14a5 5 0 015-5z M8 11v3 M6.5 12.5h3"
-            color="#fff"
-            className="w-9 h-9"
-          />
+          <Icon d={GIFT_ICON} color="#fff" className="w-9 h-9" />
         </div>
         <div className="drifter left-[16%] bottom-[12%]" style={{ animationDelay: "-5s" }}>
-          <Icon d="M3 5h13v9H3z M1 17h17 M19 6h4v12h-4z" color="#fff" className="w-8 h-8" />
+          <Icon d={TAG_ICON} color="#fff" className="w-8 h-8" />
         </div>
 
         <div className="relative mx-auto max-w-3xl px-6 pt-12 pb-20 md:pt-20 md:pb-24 text-center">
@@ -268,8 +274,8 @@ export default function BestBuyRewardLander() {
               {"The Best Buy Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on TVs, laptops, gaming gear, and home
-              appliances.
+              Discover how shoppers are unlocking hidden discount codes on Black Friday TVs, laptops, gaming gear,
+              and Christmas gifts this holiday season.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
@@ -334,11 +340,11 @@ export default function BestBuyRewardLander() {
       <section style={{ backgroundColor: "#F7F7F8" }}>
         <div className="mx-auto max-w-6xl px-6 py-16 md:py-20 text-center">
           <div>
-            <div className="text-sm font-semibold tracking-widest uppercase" style={{ color: BLUE }}>
-              Unlock rewards
+            <div className="text-sm font-semibold tracking-widest uppercase" style={{ color: HOLIDAY_RED }}>
+              Holiday savings
             </div>
             <h2 className="mt-3 font-black tracking-tight text-3xl md:text-5xl text-balance">
-              What You Can Do With Your Discount
+              What You Can Do With Your Discount This Holiday Season
             </h2>
           </div>
 
@@ -456,7 +462,7 @@ export default function BestBuyRewardLander() {
         <div className="orb w-96 h-96 -top-24 -left-24" style={{ backgroundColor: "#8CB4F7", opacity: 0.35 }} />
         <div
           className="orb w-80 h-80 -bottom-24 -right-16"
-          style={{ backgroundColor: "#001E52", animationDelay: "-5s" }}
+          style={{ backgroundColor: HOLIDAY_RED, opacity: 0.35, animationDelay: "-5s" }}
         />
 
         <div className="relative mx-auto max-w-4xl px-6 py-20 md:py-28 text-center text-white">
@@ -466,11 +472,11 @@ export default function BestBuyRewardLander() {
               Applications Open
             </span>
             <h2 className="mt-6 font-black tracking-tight text-4xl md:text-6xl leading-[1.05] text-balance">
-              Ready to Start Saving?
+              Ready to Start Saving This Holiday Season?
             </h2>
             <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              Join thousands of shoppers who have already claimed their discount code. Your savings are just a few clicks
-              away.
+              Join thousands of shoppers who have already claimed their discount code. Your Black Friday and Christmas
+              savings are just a few clicks away.
             </p>
           </div>
 
