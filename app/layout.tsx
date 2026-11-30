@@ -13,7 +13,7 @@ const SITE_URL = "https://www.bestbuydiscounts.com"
 const SITE_NAME = "Best Buy Discounts"
 const TITLE = "The Best Buy Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on Black Friday TVs, laptops, gaming gear, and Christmas gifts this holiday season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden discount codes on Cyber Monday TVs, laptops, gaming gear, and Christmas gifts this holiday season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,11 +25,11 @@ export const metadata: Metadata = {
     "Best Buy promo code",
     "Best Buy discounts",
     "Best Buy electronics deals",
-    "Best Buy Black Friday deals",
+    "Best Buy Cyber Monday deals",
     "Best Buy holiday deals",
     "Best Buy Christmas gifts",
-    "Black Friday TV deals",
-    "Black Friday laptop deals",
+    "Cyber Monday TV deals",
+    "Cyber Monday laptop deals",
     "gaming console holiday deals",
     "Christmas tech gifts and stocking stuffers",
   ],
