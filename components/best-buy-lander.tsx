@@ -35,19 +35,19 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered straight to your inbox, just in time for Cyber Monday.",
+    d: "Delivered straight to your inbox, just in time for Christmas.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Cyber Monday TVs & Home Theater",
+    t: "TVs & Home Theater",
     d: "Big-screen 4K and OLED TVs, soundbars, and streaming devices.",
     icon: "M3 4h18v12H3z M9 20h6 M12 16v4 M6 19h1 M9 19h6",
   },
   {
-    t: "Cyber Monday Laptops & Tablets",
+    t: "Laptops & Tablets",
     d: "Laptops, tablets, and monitors for work, school, or gifting.",
     icon: "M3 5h13v9H3z M1 17h17 M19 6h4v12h-4z M20.5 16h1",
   },
@@ -274,8 +274,8 @@ export default function BestBuyRewardLander() {
               {"The Best Buy Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on Cyber Monday TVs, laptops, gaming gear,
-              and Christmas gifts this holiday season.
+              Discover how shoppers are unlocking hidden discount codes on TVs, laptops, gaming gear,
+              and Christmas gifts this season.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
@@ -475,7 +475,7 @@ export default function BestBuyRewardLander() {
               Ready to Start Saving This Holiday Season?
             </h2>
             <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              Join thousands of shoppers who have already claimed their discount code. Your Cyber Monday and Christmas
+              Join thousands of shoppers who have already claimed their discount code. Your Christmas
               savings are just a few clicks away.
             </p>
           </div>
